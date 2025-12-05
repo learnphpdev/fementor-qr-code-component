@@ -10,24 +10,26 @@ img {
 
 h1 {
   color: #1f314f;
-  font-size: 22px;
+  font-size: 1.375rem;
   font-weight: 700;
   line-height: 1.2;
-  margin-top: 24px;
-  margin-bottom: 16px;
+  max-width: 256px;
+  margin: 24px auto 16px;
 }
 
 p {
-  font-size: 15px;
+  color: #68778d;
+  font-size: 0.9375rem;
   line-height: 1.4;
   letter-spacing: 0.2px;
   margin: 0;
+  max-width: 256px;
+  margin: auto;
 }
 
 .main {
   background-color: #d5e1ef;
-  height: 960px;
-  padding: 27.5px;
+  min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -37,15 +39,21 @@ p {
 .card {
   background-color: #fff;
   border-radius: 20px;
-  width: 320px;
+  width: 90%;
+  max-width: 320px;
   height: 499px;
   padding: 16px;
   text-align: center;
   box-shadow: 0 25px 25px rgba(0, 0, 0, 4.77%);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
 }
 
 .attribution {
-  font-size: 11px;
+  font-size: 0.6875rem;
   text-align: center;
 }
 .attribution a {
