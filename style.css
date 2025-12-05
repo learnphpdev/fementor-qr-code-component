@@ -1,0 +1,53 @@
+* {
+  font-family: "Outfit", sans-serif;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+h1 {
+  color: #1f314f;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-top: 24px;
+  margin-bottom: 16px;
+}
+
+p {
+  font-size: 15px;
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+  margin: 0;
+}
+
+.main {
+  background-color: #d5e1ef;
+  height: 960px;
+  padding: 27.5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 20px;
+  width: 320px;
+  height: 499px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 25px 25px rgba(0, 0, 0, 4.77%);
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
